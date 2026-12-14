@@ -119,16 +119,14 @@ real-world challenges.
 
 <div align="center">
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anand-krovvidi-51890b373/)
+
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krovvidianand-ai)
 
-</div>
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/anandsaikroovidi/)
 
----
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/anandkrovvide)
 
-<div align="center">
-
-### Learning Continuously. Building Intelligently. Solving Real-World Problems.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,100:0077B6&height=120&section=footer" width="100%"/>
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/krovvido3nb)
 
 </div>
