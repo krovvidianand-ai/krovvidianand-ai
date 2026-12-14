@@ -113,9 +113,7 @@ real-world challenges.
 
 ## 📈 Contribution Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=krovvidianand-ai&theme=react-dark&hide_border=true)](https://github.com/krovvidianand-ai)
-
----
+[View my GitHub contributions](https://github.com/krovvidianand-ai#contribution-activity)
 
 ## 🤝 Connect With Me
 
